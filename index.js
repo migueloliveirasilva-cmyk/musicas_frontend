@@ -22,4 +22,3 @@ async function buscarMusicas() {
 }
 
 buscarMusicas();
-buscarMusicas();
